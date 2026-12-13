@@ -1,0 +1,317 @@
+airport_code,airport_name,city,country,destination,distance_miles,duration_min,robotaxi_operator,robotaxi_range,canonical_url
+PHX,Phoenix Sky Harbor International Airport,Phoenix,US,Downtown Phoenix,4.6,15,Waymo,$19–$24,https://roboride.cc/airports/phx
+PHX,Phoenix Sky Harbor International Airport,Phoenix,US,Tempe / ASU,5.3,17,Waymo,$20–$25,https://roboride.cc/airports/phx
+PHX,Phoenix Sky Harbor International Airport,Phoenix,US,Desert Botanical Garden,5.4,18,Waymo,$20–$26,https://roboride.cc/airports/phx
+PHX,Phoenix Sky Harbor International Airport,Phoenix,US,Old Town Scottsdale,8.1,27,Waymo,$27–$35,https://roboride.cc/airports/phx
+PHX,Phoenix Sky Harbor International Airport,Phoenix,US,Chandler,16.9,35,Waymo,$40–$52,https://roboride.cc/airports/phx
+PHX,Phoenix Sky Harbor International Airport,Phoenix,US,"State Farm Stadium, Glendale",20.3,43,,,https://roboride.cc/airports/phx
+LAS,Harry Reid International Airport,Las Vegas,US,Allegiant Stadium,2.3,8,Waymo,$17–$22,https://roboride.cc/airports/las
+LAS,Harry Reid International Airport,Las Vegas,US,The Strip,3.1,10,Waymo,$19–$24,https://roboride.cc/airports/las
+LAS,Harry Reid International Airport,Las Vegas,US,The Sphere,3.3,11,Waymo,$20–$25,https://roboride.cc/airports/las
+LAS,Harry Reid International Airport,Las Vegas,US,Las Vegas Convention Center,4.2,14,Waymo,$22–$28,https://roboride.cc/airports/las
+LAS,Harry Reid International Airport,Las Vegas,US,Downtown / Fremont,7.7,26,Waymo,$33–$41,https://roboride.cc/airports/las
+LAS,Harry Reid International Airport,Las Vegas,US,Hoover Dam,30.2,59,,,https://roboride.cc/airports/las
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Downtown San Jose,3.8,13,Waymo,$21–$27,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Levi's Stadium,4.5,15,Waymo,$23–$29,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Mountain View,11.1,23,Waymo,$36–$46,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Palo Alto,17.8,37,Waymo,$52–$66,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Stanford University,17.8,37,Waymo,$52–$66,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Santa Cruz,35.2,65,,,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Mission District,49.4,82,Waymo,$116–$148,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Ferry Building,50.2,83,Waymo,$118–$150,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Downtown San Francisco,50.3,83,Waymo,$118–$150,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Monterey,67.6,104,,,https://roboride.cc/airports/sjc
+SJC,San Jose Mineta International Airport,San Francisco Bay Area,US,Carmel-by-the-Sea,71.5,108,,,https://roboride.cc/airports/sjc
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Mission District,12.7,27,Waymo,$40–$52,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Union Square,14.9,31,Waymo,$45–$58,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Ferry Building,15.4,32,Waymo,$47–$59,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Fisherman's Wharf,16.7,35,Waymo,$50–$63,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Downtown Oakland,17.9,38,,,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Palo Alto,21.8,46,Waymo,$62–$78,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,UC Berkeley,23.7,50,,,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Mountain View,29.3,58,Waymo,$77–$98,https://roboride.cc/airports/sfo
+SFO,San Francisco International Airport,San Francisco Bay Area,US,Napa,60.1,95,,,https://roboride.cc/airports/sfo
+BNA,Nashville International Airport,Nashville,US,Nissan Stadium,7.6,25,Waymo,$28–$36,https://roboride.cc/airports/bna
+BNA,Nashville International Airport,Nashville,US,Gaylord Opryland,7.6,25,,,https://roboride.cc/airports/bna
+BNA,Nashville International Airport,Nashville,US,The Gulch,8.3,28,Waymo,$30–$38,https://roboride.cc/airports/bna
+BNA,Nashville International Airport,Nashville,US,Franklin,22.5,47,,,https://roboride.cc/airports/bna
+SAT,San Antonio International Airport,San Antonio,US,Pearl District,8.1,27,Waymo,$26–$33,https://roboride.cc/airports/sat
+SAT,San Antonio International Airport,San Antonio,US,River Walk,9.8,20,Waymo,$25–$32,https://roboride.cc/airports/sat
+SAT,San Antonio International Airport,San Antonio,US,New Braunfels,30.5,59,,,https://roboride.cc/airports/sat
+SAT,San Antonio International Airport,San Antonio,US,Fredericksburg,72.5,110,,,https://roboride.cc/airports/sat
+SAT,San Antonio International Airport,San Antonio,US,Austin Airport (AUS),85.1,125,,,https://roboride.cc/airports/sat
+LAX,Los Angeles International Airport,Los Angeles,US,"SoFi Stadium, Inglewood",5.2,17,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Santa Monica Pier,8.8,29,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Beverly Hills,11.3,24,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,USC (University Park),11.5,24,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,West Hollywood,13.6,28,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Downtown LA,13.7,29,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Union Station,16.2,34,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Universal Studios Hollywood,17.8,37,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Downtown Long Beach,21.9,46,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Long Beach Cruise Terminal,23.2,49,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Pasadena,26.2,54,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,"Disneyland, Anaheim",37.7,68,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Huntington Beach Pier,39,69,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Newport Beach (Balboa Peninsula),48.2,80,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Irvine Spectrum,55.3,89,,,https://roboride.cc/airports/lax
+LAX,Los Angeles International Airport,Los Angeles,US,Dana Point,67,103,,,https://roboride.cc/airports/lax
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Downtown Oakland,8.9,30,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,San Francisco Airport (SFO),13.8,29,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Ferry Building,14.2,30,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Berkeley,14.5,31,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Downtown San Francisco,14.7,31,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Mission District,15.1,32,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Walnut Creek,20.5,43,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Palo Alto,24,50,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Pleasanton,24.6,52,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,San Jose Airport (SJC),37,67,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Napa,51.9,85,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Tracy,55.6,89,,,https://roboride.cc/airports/oak
+OAK,Oakland San Francisco Bay Airport,San Francisco Bay Area,US,Santa Rosa,73,110,,,https://roboride.cc/airports/oak
+SAN,San Diego International Airport,San Diego,US,San Diego cruise ship terminal,2.1,7,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,Gaslamp Quarter,3.2,11,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,San Diego Zoo,3.3,11,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,La Jolla,10.5,22,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,La Jolla,11.9,25,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,Carlsbad,39.3,70,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,Oceanside,43.1,74,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,Temecula,67.3,103,,,https://roboride.cc/airports/san
+SAN,San Diego International Airport,San Diego,US,"Disneyland, Anaheim",109.4,154,,,https://roboride.cc/airports/san
+AUS,Austin-Bergstrom International Airport,Austin,US,Circuit of the Americas (COTA),6,20,,,https://roboride.cc/airports/aus
+AUS,Austin-Bergstrom International Airport,Austin,US,South Congress,7.8,26,,,https://roboride.cc/airports/aus
+AUS,Austin-Bergstrom International Airport,Austin,US,Downtown Austin,8.5,28,,,https://roboride.cc/airports/aus
+AUS,Austin-Bergstrom International Airport,Austin,US,The Domain,18.6,39,,,https://roboride.cc/airports/aus
+AUS,Austin-Bergstrom International Airport,Austin,US,Round Rock,27.5,55,,,https://roboride.cc/airports/aus
+AUS,Austin-Bergstrom International Airport,Austin,US,Georgetown,38.5,69,,,https://roboride.cc/airports/aus
+ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,US,Mercedes-Benz Stadium,10.3,22,,,https://roboride.cc/airports/atl
+ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,US,Georgia Aquarium,11.1,23,,,https://roboride.cc/airports/atl
+ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,US,Midtown Atlanta,13.1,27,,,https://roboride.cc/airports/atl
+ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,US,Buckhead,17.9,38,,,https://roboride.cc/airports/atl
+ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,US,Alpharetta (Avalon),39.6,70,,,https://roboride.cc/airports/atl
+ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,US,Athens (University of Georgia),81.8,121,,,https://roboride.cc/airports/atl
+MIA,Miami International Airport,Miami,US,Coral Gables,4.7,16,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,Wynwood,7,23,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,Brickell,7.9,26,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,PortMiami cruise terminals,9.5,20,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,"South Beach, Miami Beach",12.6,26,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,Hard Rock Stadium,14.8,31,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,Aventura Mall,18.3,38,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,Hollywood Beach,23.8,50,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,Fort Lauderdale (Las Olas),31,60,,,https://roboride.cc/airports/mia
+MIA,Miami International Airport,Miami,US,Key Largo,64,99,,,https://roboride.cc/airports/mia
+IAH,George Bush Intercontinental Airport,Houston,US,Downtown Houston,20.4,43,,,https://roboride.cc/airports/iah
+IAH,George Bush Intercontinental Airport,Houston,US,Galleria,24,50,,,https://roboride.cc/airports/iah
+IAH,George Bush Intercontinental Airport,Houston,US,Medical Center,25.3,53,,,https://roboride.cc/airports/iah
+IAH,George Bush Intercontinental Airport,Houston,US,Hobby Airport (HOU),30.9,59,,,https://roboride.cc/airports/iah
+IAH,George Bush Intercontinental Airport,Houston,US,Katy,41.2,72,,,https://roboride.cc/airports/iah
+IAH,George Bush Intercontinental Airport,Houston,US,Galveston cruise terminals,73.4,111,,,https://roboride.cc/airports/iah
+HOU,William P. Hobby Airport,Houston,US,Medical Center,10.7,22,,,https://roboride.cc/airports/hou
+HOU,William P. Hobby Airport,Houston,US,Downtown Houston,12.3,26,,,https://roboride.cc/airports/hou
+HOU,William P. Hobby Airport,Houston,US,Galleria,16.3,34,,,https://roboride.cc/airports/hou
+HOU,William P. Hobby Airport,Houston,US,Bush Intercontinental Airport (IAH),30.8,59,,,https://roboride.cc/airports/hou
+HOU,William P. Hobby Airport,Houston,US,Katy,43.7,75,,,https://roboride.cc/airports/hou
+HOU,William P. Hobby Airport,Houston,US,Galveston cruise terminals,47.8,80,,,https://roboride.cc/airports/hou
+HOU,William P. Hobby Airport,Houston,US,The Woodlands,48.1,80,,,https://roboride.cc/airports/hou
+DFW,Dallas/Fort Worth International Airport,Dallas,US,"AT&T Stadium, Arlington",14.1,30,,,https://roboride.cc/airports/dfw
+DFW,Dallas/Fort Worth International Airport,Dallas,US,Uptown Dallas,20.2,42,,,https://roboride.cc/airports/dfw
+DFW,Dallas/Fort Worth International Airport,Dallas,US,Deep Ellum,21.7,45,,,https://roboride.cc/airports/dfw
+DFW,Dallas/Fort Worth International Airport,Dallas,US,Fort Worth Stockyards,24.8,52,,,https://roboride.cc/airports/dfw
+DFW,Dallas/Fort Worth International Airport,Dallas,US,Downtown Fort Worth,25.1,52,,,https://roboride.cc/airports/dfw
+DFW,Dallas/Fort Worth International Airport,Dallas,US,Frisco,27.4,55,,,https://roboride.cc/airports/dfw
+DAL,Dallas Love Field,Dallas,US,Uptown Dallas,6.3,21,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,Deep Ellum,7.5,25,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,DFW Airport,14.8,31,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,"Gaylord Texan, Grapevine",19,40,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,Plano,19,40,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,"AT&T Stadium, Arlington",20.1,42,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,Frisco,26.9,55,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,McKinney,34.7,64,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,Downtown Fort Worth,36.5,66,,,https://roboride.cc/airports/dal
+DAL,Dallas Love Field,Dallas,US,Denton,38.6,69,,,https://roboride.cc/airports/dal
+MCO,Orlando International Airport,Orlando,US,Downtown Orlando,11,23,,,https://roboride.cc/airports/mco
+MCO,Orlando International Airport,Orlando,US,Orange County Convention Center,12.5,26,,,https://roboride.cc/airports/mco
+MCO,Orlando International Airport,Orlando,US,International Drive (ICON Park),12.6,26,,,https://roboride.cc/airports/mco
+MCO,Orlando International Airport,Orlando,US,Universal Orlando Resort,13,27,,,https://roboride.cc/airports/mco
+MCO,Orlando International Airport,Orlando,US,Kissimmee,14.6,31,,,https://roboride.cc/airports/mco
+MCO,Orlando International Airport,Orlando,US,Walt Disney World (Disney Springs),17.3,36,,,https://roboride.cc/airports/mco
+MCO,Orlando International Airport,Orlando,US,Port Canaveral cruise terminals,53,86,,,https://roboride.cc/airports/mco
+MCO,Orlando International Airport,Orlando,US,Cocoa Beach,55.4,89,,,https://roboride.cc/airports/mco
+TPA,Tampa International Airport,Tampa,US,Port Tampa Bay cruise terminals,7.4,25,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Ybor City,7.6,25,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Downtown St. Petersburg,19.8,41,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Clearwater Beach,22.9,48,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,St. Pete Beach,27.5,55,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Bradenton,42.3,73,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Anna Maria Island,42.4,73,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Sarasota,56.5,90,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Walt Disney World (Disney Springs),86.4,126,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Kissimmee,92.1,133,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Universal Orlando Resort,94,136,,,https://roboride.cc/airports/tpa
+TPA,Tampa International Airport,Tampa,US,Downtown Orlando,102.8,146,,,https://roboride.cc/airports/tpa
+DEN,Denver International Airport,Denver,US,Cherry Creek,22.6,47,,,https://roboride.cc/airports/den
+DEN,Denver International Airport,Denver,US,"Union Station, Denver",24,50,,,https://roboride.cc/airports/den
+DEN,Denver International Airport,Denver,US,Boulder (Pearl Street),43.5,75,,,https://roboride.cc/airports/den
+DEN,Denver International Airport,Denver,US,Estes Park,73.6,111,,,https://roboride.cc/airports/den
+DEN,Denver International Airport,Denver,US,Winter Park,74,111,,,https://roboride.cc/airports/den
+DEN,Denver International Airport,Denver,US,Colorado Springs,91,132,,,https://roboride.cc/airports/den
+DEN,Denver International Airport,Denver,US,Breckenridge,98.6,141,,,https://roboride.cc/airports/den
+DEN,Denver International Airport,Denver,US,Vail,117.2,164,,,https://roboride.cc/airports/den
+ORD,Chicago O'Hare International Airport,Chicago,US,Midway Airport (MDW),19.5,41,,,https://roboride.cc/airports/ord
+ORD,Chicago O'Hare International Airport,Chicago,US,"Union Station, Chicago",19.5,41,,,https://roboride.cc/airports/ord
+ORD,Chicago O'Hare International Airport,Chicago,US,River North / Magnificent Mile,19.9,42,,,https://roboride.cc/airports/ord
+ORD,Chicago O'Hare International Airport,Chicago,US,Downtown Chicago (The Loop),20.4,43,,,https://roboride.cc/airports/ord
+ORD,Chicago O'Hare International Airport,Chicago,US,McCormick Place,22,46,,,https://roboride.cc/airports/ord
+ORD,Chicago O'Hare International Airport,Chicago,US,Downtown Milwaukee,94.2,136,,,https://roboride.cc/airports/ord
+BOS,Boston Logan International Airport,Boston,US,Seaport District,2.6,9,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,South Station,3.2,11,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,North Station (TD Garden),3.4,11,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,Back Bay / Copley Square,4.6,15,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,"Harvard Square, Cambridge",7.2,24,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,Salem,15.5,32,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,Providence,54.7,88,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,"Portsmouth, New Hampshire",64.5,100,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,Cape Cod (Hyannis),78.6,117,,,https://roboride.cc/airports/bos
+BOS,Boston Logan International Airport,Boston,US,"Newport, Rhode Island",80,119,,,https://roboride.cc/airports/bos
+BUR,Hollywood Burbank Airport,Los Angeles,US,Universal Studios Hollywood,5.5,18,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,Hollywood Bowl,8,27,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,Hollywood (Hollywood & Highland),8.9,30,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,West Hollywood,9.8,21,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,Beverly Hills,12,25,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,Downtown LA,15.5,32,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,Pasadena,16.4,34,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,USC (University Park),16.7,35,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,Santa Monica Pier,19.7,41,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,"SoFi Stadium, Inglewood",21.9,46,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,LAX Airport,23.2,49,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,"Disneyland, Anaheim",47.1,79,,,https://roboride.cc/airports/bur
+BUR,Hollywood Burbank Airport,Los Angeles,US,Santa Barbara,99.8,143,,,https://roboride.cc/airports/bur
+LGB,Long Beach Airport,Los Angeles,US,Downtown Long Beach,5.2,17,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Long Beach Cruise Terminal & Queen Mary,6.4,21,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,San Pedro cruise terminal,11.3,24,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,"Disneyland, Anaheim",17.1,36,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Anaheim Convention Center,17.1,36,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Huntington Beach Pier,18.2,38,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,USC (University Park),20.6,43,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Downtown LA,21.7,45,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,LAX Airport,21.8,46,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,John Wayne Airport (SNA),24.4,51,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Newport Beach (Balboa Peninsula),26.8,55,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,West Hollywood,28.6,57,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Beverly Hills,28.9,57,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Santa Monica,30.4,59,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Irvine Spectrum,33.5,63,,,https://roboride.cc/airports/lgb
+LGB,Long Beach Airport,Los Angeles,US,Dana Point,45.6,77,,,https://roboride.cc/airports/lgb
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Newport Beach (Balboa Peninsula),7,23,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Irvine Spectrum,9.4,20,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Huntington Beach Pier,9.9,21,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Anaheim Convention Center,11.6,24,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,"Disneyland, Anaheim",12.6,26,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Laguna Beach,13.3,28,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Dana Point,22.3,47,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Downtown Long Beach,25.4,53,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Downtown LA,43.8,75,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,LAX Airport,46.2,78,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,West Hollywood,51.5,84,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Beverly Hills,52.4,85,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Santa Monica,54.8,88,,,https://roboride.cc/airports/sna
+SNA,"John Wayne Airport, Orange County",Los Angeles,US,Downtown San Diego,99.7,143,,,https://roboride.cc/airports/sna
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Port Everglades cruise terminals,3,10,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,"Las Olas Boulevard, Fort Lauderdale",4.1,14,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Hollywood Beach,5.7,19,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Fort Lauderdale Beach,5.7,19,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Wynwood,24.5,51,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Miami Beach,25.1,53,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Boca Raton,26.1,54,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,PortMiami cruise terminals,26.3,54,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Miami Airport (MIA),26.9,55,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Brickell,27.4,55,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Coral Gables,30,58,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,West Palm Beach,57.2,91,,,https://roboride.cc/airports/fll
+FLL,Fort Lauderdale-Hollywood International Airport,Miami,US,Key Largo,90.5,131,,,https://roboride.cc/airports/fll
+SEA,Seattle-Tacoma International Airport,Seattle,US,Downtown Seattle & Pike Place Market,14.2,30,,,https://roboride.cc/airports/sea
+SEA,Seattle-Tacoma International Airport,Seattle,US,Pier 66 cruise terminal (Bell Street),14.5,30,,,https://roboride.cc/airports/sea
+SEA,Seattle-Tacoma International Airport,Seattle,US,Space Needle,15.3,32,,,https://roboride.cc/airports/sea
+SEA,Seattle-Tacoma International Airport,Seattle,US,Bellevue,15.5,33,,,https://roboride.cc/airports/sea
+SEA,Seattle-Tacoma International Airport,Seattle,US,Pier 91 cruise terminal (Smith Cove),16.5,35,,,https://roboride.cc/airports/sea
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,National Mall,3.4,11,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,Old Town Alexandria,4.2,14,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,"Union Station, Washington",4.6,15,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,Georgetown,5.5,18,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,National Harbor,6.2,21,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,Fairfax,18.5,39,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,Dulles Airport (IAD),30.2,59,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,Annapolis,39.2,69,,,https://roboride.cc/airports/dca
+DCA,Ronald Reagan Washington National Airport,"Washington, D.C.",US,Baltimore Inner Harbor,48.2,80,,,https://roboride.cc/airports/dca
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Reston Town Center,6.8,23,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Tysons,15.8,33,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Leesburg,16.2,34,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Manassas,17.9,38,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,"Arlington, Virginia",25.9,53,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Georgetown,27.2,55,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,"Downtown Washington, near the White House",29.5,58,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Old Town Alexandria,31.1,60,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Winchester,52.7,86,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,BWI Airport,57.6,92,,,https://roboride.cc/airports/iad
+IAD,Washington Dulles International Airport,"Washington, D.C.",US,Baltimore Inner Harbor,64.9,101,,,https://roboride.cc/airports/iad
+LGA,LaGuardia Airport,New York,US,Grand Central Terminal,7.2,24,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,Midtown Manhattan (Times Square),7.7,25,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,Penn Station,8.3,28,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,Manhattan Cruise Terminal,8.4,28,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,Downtown Brooklyn,10.8,23,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,Lower Manhattan (Wall Street),11.1,23,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,Jersey City (Exchange Place),11.9,25,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,JFK Airport,13.6,29,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,MetLife Stadium,13.8,29,,,https://roboride.cc/airports/lga
+LGA,LaGuardia Airport,New York,US,Newark Airport (EWR),21.6,45,,,https://roboride.cc/airports/lga
+EWR,Newark Liberty International Airport,New York,US,Jersey City (Exchange Place),9.8,21,,,https://roboride.cc/airports/ewr
+EWR,Newark Liberty International Airport,New York,US,Lower Manhattan (Wall Street),11.1,23,,,https://roboride.cc/airports/ewr
+EWR,Newark Liberty International Airport,New York,US,Downtown Brooklyn,12.4,26,,,https://roboride.cc/airports/ewr
+EWR,Newark Liberty International Airport,New York,US,MetLife Stadium,12.8,27,,,https://roboride.cc/airports/ewr
+EWR,Newark Liberty International Airport,New York,US,Penn Station,13.3,28,,,https://roboride.cc/airports/ewr
+EWR,Newark Liberty International Airport,New York,US,Midtown Manhattan (Times Square),14,29,,,https://roboride.cc/airports/ewr
+EWR,Newark Liberty International Airport,New York,US,Grand Central Terminal,14.4,30,,,https://roboride.cc/airports/ewr
+AUH,Zayed International Airport (Abu Dhabi),Abu Dhabi,AE,Yas Island,5.7,19,,,https://roboride.cc/airports/auh
+AUH,Zayed International Airport (Abu Dhabi),Abu Dhabi,AE,Saadiyat Island,22.2,47,,,https://roboride.cc/airports/auh
+DXB,Dubai International Airport,Dubai,AE,Downtown Dubai,8.7,29,,,https://roboride.cc/airports/dxb
+DXB,Dubai International Airport,Dubai,AE,Umm Suqeim,16.6,35,,,https://roboride.cc/airports/dxb
+DXB,Dubai International Airport,Dubai,AE,Dubai Marina,23.6,49,,,https://roboride.cc/airports/dxb
+WUH,Wuhan Tianhe International Airport,Wuhan,CN,Hankou,18.9,40,,,https://roboride.cc/airports/wuh
+WUH,Wuhan Tianhe International Airport,Wuhan,CN,Optics Valley,28.7,57,,,https://roboride.cc/airports/wuh
+LHR,London Heathrow Airport,London,GB,Kensington,15.6,33,,,https://roboride.cc/airports/lhr
+LHR,London Heathrow Airport,London,GB,Central / Soho,18,38,,,https://roboride.cc/airports/lhr
+LHR,London Heathrow Airport,London,GB,Shoreditch,21.2,45,,,https://roboride.cc/airports/lhr
+AMS,Amsterdam Airport Schiphol,Amsterdam,NL,Zuidas,6.5,22,,,https://roboride.cc/airports/ams
+AMS,Amsterdam Airport Schiphol,Amsterdam,NL,Amsterdam Centraal,9.7,20,,,https://roboride.cc/airports/ams
+CDG,Paris Charles de Gaulle Airport,Paris,FR,Central Paris,18,38,,,https://roboride.cc/airports/cdg
+ORY,Paris Orly Airport,Paris,FR,Central Paris,12,25,,,https://roboride.cc/airports/ory
+FCO,Rome Fiumicino Airport (Leonardo da Vinci),Rome,IT,Colosseum,18.5,39,,,https://roboride.cc/airports/fco
+FCO,Rome Fiumicino Airport (Leonardo da Vinci),Rome,IT,Termini,19.4,41,,,https://roboride.cc/airports/fco
+CIA,Rome Ciampino Airport,Rome,IT,Colosseum,10.5,22,,,https://roboride.cc/airports/cia
+CIA,Rome Ciampino Airport,Rome,IT,Termini,10.9,23,,,https://roboride.cc/airports/cia
+NRT,Narita International Airport,Tokyo,JP,Tokyo Station,45.6,77,,,https://roboride.cc/airports/nrt
+NRT,Narita International Airport,Tokyo,JP,Shibuya,50.6,83,,,https://roboride.cc/airports/nrt
+MAD,Adolfo Suárez Madrid-Barajas Airport,Madrid,ES,Atocha,11.6,24,,,https://roboride.cc/airports/mad
+MAD,Adolfo Suárez Madrid-Barajas Airport,Madrid,ES,Puerta del Sol,11.6,24,,,https://roboride.cc/airports/mad
+HNL,Daniel K. Inouye International Airport,Honolulu,US,Waikiki,8.4,28,,,https://roboride.cc/airports/hnl
+PHL,Philadelphia International Airport,Philadelphia,US,Center City,8.7,29,,,https://roboride.cc/airports/phl
+MSY,Louis Armstrong New Orleans International Airport,New Orleans,US,French Quarter,15.1,32,,,https://roboride.cc/airports/msy
+BWI,Baltimore/Washington International Thurgood Marshall Airport,Baltimore,US,Inner Harbor,10.4,22,,,https://roboride.cc/airports/bwi
+PIT,Pittsburgh International Airport,Pittsburgh,US,Downtown,15.6,33,,,https://roboride.cc/airports/pit
+MSP,Minneapolis-St. Paul International Airport,Minneapolis,US,Mall of America,2.9,10,,,https://roboride.cc/airports/msp
+MSP,Minneapolis-St. Paul International Airport,Minneapolis,US,Downtown,8.7,29,,,https://roboride.cc/airports/msp
+PDX,Portland International Airport,Portland,US,Downtown,8.2,27,,,https://roboride.cc/airports/pdx
+STL,St. Louis Lambert International Airport,St. Louis,US,Gateway Arch,16.8,35,,,https://roboride.cc/airports/stl
+CLT,Charlotte Douglas International Airport,Charlotte,US,Uptown,7.3,24,,,https://roboride.cc/airports/clt
+DTW,Detroit Metropolitan Wayne County Airport,Detroit,US,Downtown,22.7,48,,,https://roboride.cc/airports/dtw
+SMF,Sacramento International Airport,Sacramento,US,Downtown,12,25,,,https://roboride.cc/airports/smf
+JFK,John F. Kennedy International Airport,New York City,US,"Williamsburg, Brooklyn",13.4,28,,,https://roboride.cc/airports/jfk
+JFK,John F. Kennedy International Airport,New York City,US,Downtown Brooklyn,14.9,31,,,https://roboride.cc/airports/jfk
+JFK,John F. Kennedy International Airport,New York City,US,Wall Street,16.6,35,,,https://roboride.cc/airports/jfk
+JFK,John F. Kennedy International Airport,New York City,US,Times Square,17.3,36,,,https://roboride.cc/airports/jfk
+JFK,John F. Kennedy International Airport,New York City,US,Penn Station,17.4,36,,,https://roboride.cc/airports/jfk
+JFK,John F. Kennedy International Airport,New York City,US,Jersey City (Exchange Place),18.3,38,,,https://roboride.cc/airports/jfk
+JFK,John F. Kennedy International Airport,New York City,US,MetLife Stadium,25,52,,,https://roboride.cc/airports/jfk
+HND,Tokyo Haneda Airport,Tokyo,JP,Shibuya,11.2,24,,,https://roboride.cc/airports/hnd
+HND,Tokyo Haneda Airport,Tokyo,JP,Tokyo Station,11.7,25,,,https://roboride.cc/airports/hnd
+SIN,Singapore Changi Airport,Singapore,SG,Marina Bay,13.6,29,,,https://roboride.cc/airports/sin
