@@ -1,0 +1,1127 @@
+{
+  "type": "FeatureCollection",
+  "name": "roboride-55-airports-holiday-2026",
+  "publisher": "Roboride.cc",
+  "license": "CC BY 4.0",
+  "updated_on": "2026-12-13",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0101,
+          33.4352
+        ]
+      },
+      "properties": {
+        "code": "PHX",
+        "name": "Phoenix Sky Harbor International Airport",
+        "city": "Phoenix",
+        "country": "US",
+        "robotaxi_status": "curbside-live",
+        "operators": [
+          "waymo"
+        ],
+        "pickup_location": "Terminals 3 and 4, Level 1 outer curb at south door 8 (near arrivals), plus the 24th Street and 44th Street PHX Sky Train stations",
+        "canonical_url": "https://roboride.cc/airports/phx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1522,
+          36.084
+        ]
+      },
+      "properties": {
+        "code": "LAS",
+        "name": "Harry Reid International Airport",
+        "city": "Las Vegas",
+        "country": "US",
+        "robotaxi_status": "curbside-live",
+        "operators": [
+          "zoox",
+          "waymo"
+        ],
+        "pickup_location": "Zoox: designated robotaxi spots at Terminal 1 and Terminal 3 (the Zoox app shows the spot). Waymo: Terminal 1 across from the terminal, Level 0; Terminal 3 arrivals outer curb, Level 0",
+        "canonical_url": "https://roboride.cc/airports/las"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.9289,
+          37.3639
+        ]
+      },
+      "properties": {
+        "code": "SJC",
+        "name": "San Jose Mineta International Airport",
+        "city": "San Francisco Bay Area",
+        "country": "US",
+        "robotaxi_status": "curbside-live",
+        "operators": [
+          "waymo"
+        ],
+        "pickup_location": "Terminal A: Stop 9. Terminal B: Stop 7 on the Ground Transportation Island, by the Rental Car Center. Drop-offs at the Departures curb of both terminals",
+        "canonical_url": "https://roboride.cc/airports/sjc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.379,
+          37.6213
+        ]
+      },
+      "properties": {
+        "code": "SFO",
+        "name": "San Francisco International Airport",
+        "city": "San Francisco Bay Area",
+        "country": "US",
+        "robotaxi_status": "sky-train-or-offsite",
+        "operators": [
+          "waymo"
+        ],
+        "pickup_location": "Rental Car Center (about 15 minutes by AirTrain), Grand Hyatt at SFO outside near the valet (about 10 minutes by AirTrain), and International Terminal Courtyard G, Level 1",
+        "canonical_url": "https://roboride.cc/airports/sfo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.6774,
+          36.1263
+        ]
+      },
+      "properties": {
+        "code": "BNA",
+        "name": "Nashville International Airport",
+        "city": "Nashville",
+        "country": "US",
+        "robotaxi_status": "curbside-live",
+        "operators": [
+          "waymo"
+        ],
+        "pickup_location": "The ride-app area of Terminal Garage 2, the Ground Transportation Center on Level 1 (pickups and drop-offs)",
+        "canonical_url": "https://roboride.cc/airports/bna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4698,
+          29.5337
+        ]
+      },
+      "properties": {
+        "code": "SAT",
+        "name": "San Antonio International Airport",
+        "city": "San Antonio",
+        "country": "US",
+        "robotaxi_status": "curbside-live",
+        "operators": [
+          "waymo"
+        ],
+        "pickup_location": "Curbside at Departures, and at the Arrivals outer curb near Rideshare Zone 2, Terminals A and B (pickups and drop-offs at both)",
+        "canonical_url": "https://roboride.cc/airports/sat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4085,
+          33.9416
+        ]
+      },
+      "properties": {
+        "code": "LAX",
+        "name": "Los Angeles International Airport",
+        "city": "Los Angeles",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at the LAX terminals. Guides point Waymo riders to the LAX/Metro Transit Center and the LAX-it area outside the terminal loop",
+        "canonical_url": "https://roboride.cc/airports/lax"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2197,
+          37.7126
+        ]
+      },
+      "properties": {
+        "code": "OAK",
+        "name": "Oakland San Francisco Bay Airport",
+        "city": "San Francisco Bay Area",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at OAK: rideshare, taxis and pre-booked transfers use the terminal curbs",
+        "canonical_url": "https://roboride.cc/airports/oak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1933,
+          32.7338
+        ]
+      },
+      "properties": {
+        "code": "SAN",
+        "name": "San Diego International Airport",
+        "city": "San Diego",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at SAN: rideshare and pre-booked transfers use the Terminal 1 and Terminal 2 curbs",
+        "canonical_url": "https://roboride.cc/airports/san"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6664,
+          30.1975
+        ]
+      },
+      "properties": {
+        "code": "AUS",
+        "name": "Austin-Bergstrom International Airport",
+        "city": "Austin",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at AUS: Uber does not offer Waymo on airport trips, and Tesla lists no airport pickups",
+        "canonical_url": "https://roboride.cc/airports/aus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4277,
+          33.6407
+        ]
+      },
+      "properties": {
+        "code": "ATL",
+        "name": "Hartsfield-Jackson Atlanta International Airport",
+        "city": "Atlanta",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at ATL: Uber does not offer Waymo on airport trips",
+        "canonical_url": "https://roboride.cc/airports/atl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.287,
+          25.7959
+        ]
+      },
+      "properties": {
+        "code": "MIA",
+        "name": "Miami International Airport",
+        "city": "Miami",
+        "country": "US",
+        "robotaxi_status": "testing",
+        "operators": [],
+        "pickup_location": "No public robotaxi pickup at MIA: Waymo tests with employees only",
+        "canonical_url": "https://roboride.cc/airports/mia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3414,
+          29.9902
+        ]
+      },
+      "properties": {
+        "code": "IAH",
+        "name": "George Bush Intercontinental Airport",
+        "city": "Houston",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at IAH",
+        "canonical_url": "https://roboride.cc/airports/iah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.2789,
+          29.6454
+        ]
+      },
+      "properties": {
+        "code": "HOU",
+        "name": "William P. Hobby Airport",
+        "city": "Houston",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at Hobby (HOU)",
+        "canonical_url": "https://roboride.cc/airports/hou"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0403,
+          32.8998
+        ]
+      },
+      "properties": {
+        "code": "DFW",
+        "name": "Dallas/Fort Worth International Airport",
+        "city": "Dallas",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at DFW",
+        "canonical_url": "https://roboride.cc/airports/dfw"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8518,
+          32.8471
+        ]
+      },
+      "properties": {
+        "code": "DAL",
+        "name": "Dallas Love Field",
+        "city": "Dallas",
+        "country": "US",
+        "robotaxi_status": "testing",
+        "operators": [],
+        "pickup_location": "Waymo is testing at the Love Field terminals; no public pickups yet",
+        "canonical_url": "https://roboride.cc/airports/dal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3081,
+          28.4312
+        ]
+      },
+      "properties": {
+        "code": "MCO",
+        "name": "Orlando International Airport",
+        "city": "Orlando",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at MCO",
+        "canonical_url": "https://roboride.cc/airports/mco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5332,
+          27.9755
+        ]
+      },
+      "properties": {
+        "code": "TPA",
+        "name": "Tampa International Airport",
+        "city": "Tampa",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at TPA",
+        "canonical_url": "https://roboride.cc/airports/tpa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.6737,
+          39.8561
+        ]
+      },
+      "properties": {
+        "code": "DEN",
+        "name": "Denver International Airport",
+        "city": "Denver",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at DEN: Waymo's Denver area does not reach the airport",
+        "canonical_url": "https://roboride.cc/airports/den"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9073,
+          41.9742
+        ]
+      },
+      "properties": {
+        "code": "ORD",
+        "name": "Chicago O'Hare International Airport",
+        "city": "Chicago",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at O'Hare (ORD): pre-booked transfers, taxis, and rideshare use the designated Terminal 1\u20133 and Terminal 5 ground transport zones",
+        "canonical_url": "https://roboride.cc/airports/ord"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0096,
+          42.3656
+        ]
+      },
+      "properties": {
+        "code": "BOS",
+        "name": "Boston Logan International Airport",
+        "city": "Boston",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at Boston Logan (BOS): taxis, pre-booked cars, and rideshare use Central Parking and Terminal E curbside zones",
+        "canonical_url": "https://roboride.cc/airports/bos"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3587,
+          34.2007
+        ]
+      },
+      "properties": {
+        "code": "BUR",
+        "name": "Hollywood Burbank Airport",
+        "city": "Los Angeles",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at BUR. Uber and Lyft pick up at the rideshare plaza in front of the new terminal's main entrance; taxis on the ground floor of the parking structure",
+        "canonical_url": "https://roboride.cc/airports/bur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1516,
+          33.8177
+        ]
+      },
+      "properties": {
+        "code": "LGB",
+        "name": "Long Beach Airport",
+        "city": "Los Angeles",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at LGB: Long Beach is outside Waymo's Los Angeles area",
+        "canonical_url": "https://roboride.cc/airports/lgb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.8675,
+          33.6762
+        ]
+      },
+      "properties": {
+        "code": "SNA",
+        "name": "John Wayne Airport, Orange County",
+        "city": "Los Angeles",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at SNA: Waymo carries no riders in Orange County",
+        "canonical_url": "https://roboride.cc/airports/sna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1506,
+          26.0742
+        ]
+      },
+      "properties": {
+        "code": "FLL",
+        "name": "Fort Lauderdale-Hollywood International Airport",
+        "city": "Miami",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at FLL: Waymo's and Tesla's Miami areas stay in Miami-Dade",
+        "canonical_url": "https://roboride.cc/airports/fll"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3088,
+          47.4502
+        ]
+      },
+      "properties": {
+        "code": "SEA",
+        "name": "Seattle-Tacoma International Airport",
+        "city": "Seattle",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at SEA: no robotaxi carries public riders in Seattle",
+        "canonical_url": "https://roboride.cc/airports/sea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0377,
+          38.8512
+        ]
+      },
+      "properties": {
+        "code": "DCA",
+        "name": "Ronald Reagan Washington National Airport",
+        "city": "Washington, D.C.",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at DCA: no robotaxi carries public riders in the Washington area",
+        "canonical_url": "https://roboride.cc/airports/dca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4565,
+          38.9531
+        ]
+      },
+      "properties": {
+        "code": "IAD",
+        "name": "Washington Dulles International Airport",
+        "city": "Washington, D.C.",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at IAD: no robotaxi carries public riders in the Washington area",
+        "canonical_url": "https://roboride.cc/airports/iad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.874,
+          40.7769
+        ]
+      },
+      "properties": {
+        "code": "LGA",
+        "name": "LaGuardia Airport",
+        "city": "New York",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi at LGA: none runs anywhere in New York City",
+        "canonical_url": "https://roboride.cc/airports/lga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1745,
+          40.6895
+        ]
+      },
+      "properties": {
+        "code": "EWR",
+        "name": "Newark Liberty International Airport",
+        "city": "New York",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi at EWR: no robotaxi carries public riders in the New York area",
+        "canonical_url": "https://roboride.cc/airports/ewr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6511,
+          24.433
+        ]
+      },
+      "properties": {
+        "code": "AUH",
+        "name": "Zayed International Airport (Abu Dhabi)",
+        "city": "Abu Dhabi",
+        "country": "AE",
+        "robotaxi_status": "testing",
+        "operators": [],
+        "pickup_location": "No confirmed driverless pickup at AUH: WeRide's robotaxis on Uber have run highway routes to and from the airport with a safety specialist on board",
+        "canonical_url": "https://roboride.cc/airports/auh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.3644,
+          25.2532
+        ]
+      },
+      "properties": {
+        "code": "DXB",
+        "name": "Dubai International Airport",
+        "city": "Dubai",
+        "country": "AE",
+        "robotaxi_status": "sky-train-or-offsite",
+        "operators": [
+          "apollo-go",
+          "weride"
+        ],
+        "pickup_location": "No robotaxi at DXB: take a taxi or the Metro, then ride Apollo Go in its app or on Uber inside Jumeirah, Umm Suqeim, Al Quoz, Al Barsha, Dubai Hills or JLT",
+        "canonical_url": "https://roboride.cc/airports/dxb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2081,
+          30.7838
+        ]
+      },
+      "properties": {
+        "code": "WUH",
+        "name": "Wuhan Tianhe International Airport",
+        "city": "Wuhan",
+        "country": "CN",
+        "robotaxi_status": "curbside-live",
+        "operators": [
+          "apollo-go"
+        ],
+        "pickup_location": "Reserve an Apollo Go pickup or drop-off at the airport in the Apollo Go or Baidu Maps app",
+        "canonical_url": "https://roboride.cc/airports/wuh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4543,
+          51.47
+        ]
+      },
+      "properties": {
+        "code": "LHR",
+        "name": "London Heathrow Airport",
+        "city": "London",
+        "country": "GB",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at Heathrow yet; Wayve + Uber operates in central London zones",
+        "canonical_url": "https://roboride.cc/airports/lhr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7639,
+          52.3086
+        ]
+      },
+      "properties": {
+        "code": "AMS",
+        "name": "Amsterdam Airport Schiphol",
+        "city": "Amsterdam",
+        "country": "NL",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No commercial robotaxi service in the Netherlands yet",
+        "canonical_url": "https://roboride.cc/airports/ams"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5479,
+          49.0097
+        ]
+      },
+      "properties": {
+        "code": "CDG",
+        "name": "Paris Charles de Gaulle Airport",
+        "city": "Paris",
+        "country": "FR",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi in France yet: official taxis wait at the signed ranks outside each terminal, at a flat fare to Paris",
+        "canonical_url": "https://roboride.cc/airports/cdg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3652,
+          48.7262
+        ]
+      },
+      "properties": {
+        "code": "ORY",
+        "name": "Paris Orly Airport",
+        "city": "Paris",
+        "country": "FR",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi in France yet: official taxis wait at the signed ranks, at a flat fare to Paris",
+        "canonical_url": "https://roboride.cc/airports/ory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2389,
+          41.8003
+        ]
+      },
+      "properties": {
+        "code": "FCO",
+        "name": "Rome Fiumicino Airport (Leonardo da Vinci)",
+        "city": "Rome",
+        "country": "IT",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi in Italy: white licensed taxis wait at the Arrivals level of Terminals 1 and 3, at a fixed fare to central Rome",
+        "canonical_url": "https://roboride.cc/airports/fco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5949,
+          41.7994
+        ]
+      },
+      "properties": {
+        "code": "CIA",
+        "name": "Rome Ciampino Airport",
+        "city": "Rome",
+        "country": "IT",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi in Italy: licensed taxis wait at the Arrivals terminal, at a fixed fare to central Rome",
+        "canonical_url": "https://roboride.cc/airports/cia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.3929,
+          35.772
+        ]
+      },
+      "properties": {
+        "code": "NRT",
+        "name": "Narita International Airport",
+        "city": "Tokyo",
+        "country": "JP",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi in Japan yet: fixed-fare taxis leave from stand No. 15 at Terminal 1, No. 28 and No. 31-A at Terminal 2, and Terminal 3's taxi stand",
+        "canonical_url": "https://roboride.cc/airports/nrt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5676,
+          40.4983
+        ]
+      },
+      "properties": {
+        "code": "MAD",
+        "name": "Adolfo Su\u00e1rez Madrid-Barajas Airport",
+        "city": "Madrid",
+        "country": "ES",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi in Spain: white taxis with a red stripe wait at the ranks outside Arrivals (floor 0) of each terminal; Uber, Bolt and Cabify meet riders in car parks P1, P2 and P4",
+        "canonical_url": "https://roboride.cc/airports/mad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.9225,
+          21.3187
+        ]
+      },
+      "properties": {
+        "code": "HNL",
+        "name": "Daniel K. Inouye International Airport",
+        "city": "Honolulu",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi in Hawaii: taxis wait on the center median in front of baggage claim, where dispatchers in yellow shirts assign them; Uber and Lyft use the airport's marked ride app pickup zones",
+        "canonical_url": "https://roboride.cc/airports/hnl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2424,
+          39.8744
+        ]
+      },
+      "properties": {
+        "code": "PHL",
+        "name": "Philadelphia International Airport",
+        "city": "Philadelphia",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at PHL: taxis wait at Zone 5 on the Commercial Roadway, ride apps pick up at Zone 7 outside each baggage claim, and limousines and vans at Zone 6",
+        "canonical_url": "https://roboride.cc/airports/phl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.258,
+          29.9934
+        ]
+      },
+      "properties": {
+        "code": "MSY",
+        "name": "Louis Armstrong New Orleans International Airport",
+        "city": "New Orleans",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at MSY: taxis load on the Arrivals Curb outside Level 1 Baggage Claim Door 7, and Uber and Lyft pick up on the middle curb outside baggage claim",
+        "canonical_url": "https://roboride.cc/airports/msy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6684,
+          39.1774
+        ]
+      },
+      "properties": {
+        "code": "BWI",
+        "name": "Baltimore/Washington International Thurgood Marshall Airport",
+        "city": "Baltimore",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at BWI: taxis wait on the Arrivals (lower) level outside Doors 5 and 13, and Uber and Lyft pick up on the outer curb of the Departures (upper) level between Doors 5 and 12",
+        "canonical_url": "https://roboride.cc/airports/bwi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.2329,
+          40.4915
+        ]
+      },
+      "properties": {
+        "code": "PIT",
+        "name": "Pittsburgh International Airport",
+        "city": "Pittsburgh",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at PIT: Uber and Lyft pick up across the road from Door 7 on the Ground Level, and the 28X Airport Flyer bus stops outside Door 9",
+        "canonical_url": "https://roboride.cc/airports/pit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2223,
+          44.8848
+        ]
+      },
+      "properties": {
+        "code": "MSP",
+        "name": "Minneapolis-St. Paul International Airport",
+        "city": "Minneapolis",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at MSP: at Terminal 1 taxis start one level up from the Tram Level and ride apps pick up in the Ground Transportation Center on Level 1 of the Green/Gold ramps; at Terminal 2 taxis use the Ground Transport Center in the Purple Ramp and ride apps its second level",
+        "canonical_url": "https://roboride.cc/airports/msp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5951,
+          45.5898
+        ]
+      },
+      "properties": {
+        "code": "PDX",
+        "name": "Portland International Airport",
+        "city": "Portland",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at PDX: taxis and ride apps (Uber, Lyft, Wingz) pick up in the Transportation Plaza on Level 1 of the short-term parking garage, and the MAX Red Line leaves from the south end of the terminal",
+        "canonical_url": "https://roboride.cc/airports/pdx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.37,
+          38.7487
+        ]
+      },
+      "properties": {
+        "code": "STL",
+        "name": "St. Louis Lambert International Airport",
+        "city": "St. Louis",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at STL: taxis wait at Terminal 1 through Door 14 on the garage's Yellow Level and at Terminal 2 across from Door 12 in the garage; Uber and Lyft pick up at Terminal 1 Door 6 (Departure Level) and Terminal 2 Door 12 (Arrivals Level)",
+        "canonical_url": "https://roboride.cc/airports/stl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9431,
+          35.214
+        ]
+      },
+      "properties": {
+        "code": "CLT",
+        "name": "Charlotte Douglas International Airport",
+        "city": "Charlotte",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at CLT: taxis wait on the outer curb of the Arrivals/Baggage Claim level in Zone 1, and ride apps pick up on the Departures/Ticketing level (upper level, inner lanes, Zones 1 to 3)",
+        "canonical_url": "https://roboride.cc/airports/clt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.3554,
+          42.2162
+        ]
+      },
+      "properties": {
+        "code": "DTW",
+        "name": "Detroit Metropolitan Wayne County Airport",
+        "city": "Detroit",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at DTW: taxis dispatch from the Ground Transportation Center on Level 4 at both terminals, and ride apps meet in the Big Blue Deck, Level 1 (Evans) or the McNamara Parking Garage, Level 4",
+        "canonical_url": "https://roboride.cc/airports/dtw"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.5908,
+          38.6951
+        ]
+      },
+      "properties": {
+        "code": "SMF",
+        "name": "Sacramento International Airport",
+        "city": "Sacramento",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi pickup at SMF: taxis wait in the ground transportation area next to baggage claim, ride apps pick up at each terminal's marked ride share area, and SacRT's Route 142 stops at Terminals A and B",
+        "canonical_url": "https://roboride.cc/airports/smf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7781,
+          40.6413
+        ]
+      },
+      "properties": {
+        "code": "JFK",
+        "name": "John F. Kennedy International Airport",
+        "city": "New York City",
+        "country": "US",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi at JFK: none runs anywhere in New York City",
+        "canonical_url": "https://roboride.cc/airports/jfk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7798,
+          35.5494
+        ]
+      },
+      "properties": {
+        "code": "HND",
+        "name": "Tokyo Haneda Airport",
+        "city": "Tokyo",
+        "country": "JP",
+        "robotaxi_status": "testing",
+        "operators": [],
+        "pickup_location": "No robotaxi in Tokyo yet; GO and Uber taxis use the app taxi stands (T1 near Exit 7 and T2 near Exit 2 on the 2nd floor, T3 on P5 floor 8)",
+        "canonical_url": "https://roboride.cc/airports/hnd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9915,
+          1.3644
+        ]
+      },
+      "properties": {
+        "code": "SIN",
+        "name": "Singapore Changi Airport",
+        "city": "Singapore",
+        "country": "SG",
+        "robotaxi_status": "not-available",
+        "operators": [],
+        "pickup_location": "No robotaxi at Changi: taxis wait at the Arrival taxi stands of Terminals 1 to 4, and Grab and other ride-hailing cars at the Arrival and Ride-Hailing pick-up points",
+        "canonical_url": "https://roboride.cc/airports/sin"
+      }
+    }
+  ]
+}
